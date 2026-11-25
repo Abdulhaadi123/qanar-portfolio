@@ -3,8 +3,7 @@ node_modules
 out
 next-env.d.ts
 *.tsbuildinfo
-.env
-.env.*
 !.env.example
 AGENTS.md
 .claude
+config.bat
